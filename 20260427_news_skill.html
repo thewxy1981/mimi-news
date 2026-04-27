@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蜜蜜早报(权威版) - 2026年04月27日</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+        .header {
+            background: linear-gradient(135deg, #c0392b 0%, #e74c3c 50%, #f39c12 100%);
+            padding: 35px 30px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .header h1 {
+            font-size: 2em;
+            font-weight: 800;
+            margin-bottom: 6px;
+            position: relative;
+            z-index: 1;
+        }
+        .header .date {
+            font-size: 1em;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+        .header .mascot {
+            font-size: 2.5em;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        .header .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-top: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        .content {
+            padding: 25px;
+        }
+        .news-section {
+            margin-bottom: 28px;
+        }
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.2em;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+        }
+        .section-icon {
+            font-size: 1.3em;
+        }
+        .section-line {
+            flex: 1;
+            height: 2px;
+            background: linear-gradient(90deg, #ddd, transparent);
+        }
+        .section-source {
+            font-size: 0.7em;
+            color: #999;
+            font-weight: 400;
+        }
+        .news-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .news-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border-left: 4px solid #667eea;
+        }
+        .news-card:hover {
+            transform: translateX(4px);
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+        .news-card a {
+            display: block;
+            padding: 14px;
+            text-decoration: none;
+            color: inherit;
+        }
+        .news-card h3 {
+            font-size: 0.95em;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 4px;
+            line-height: 1.4;
+        }
+        .news-card p {
+            font-size: 0.82em;
+            color: #666;
+            line-height: 1.5;
+        }
+        .news-card .meta {
+            font-size: 0.72em;
+            color: #999;
+            margin-top: 4px;
+        }
+        .tag {
+            display: inline-block;
+            padding: 2px 7px;
+            border-radius: 8px;
+            font-size: 0.68em;
+            font-weight: 600;
+            margin-right: 4px;
+        }
+        .tag-hot { background: #ffe0e0; color: #e74c3c; }
+        .tag-new { background: #e0f7fa; color: #00bcd4; }
+        .tag-deep { background: #fff3e0; color: #e67e22; }
+        .hot { border-left-color: #e74c3c; }
+        .tech { border-left-color: #3498db; }
+        .finance { border-left-color: #2ecc71; }
+        .world { border-left-color: #e67e22; }
+        .politics { border-left-color: #9b59b6; }
+        .ent { border-left-color: #ff69b4; }
+        .footer {
+            background: #f8f9fa;
+            padding: 18px;
+            text-align: center;
+            color: #999;
+            font-size: 0.82em;
+            border-top: 1px solid #eee;
+        }
+        .footer .heart {
+            color: #e74c3c;
+        }
+        .source-list {
+            margin-top: 8px;
+            font-size: 0.75em;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="mascot">📰</div>
+            <h1>蜜蜜早报 · 权威版</h1>
+            <div class="date">2026年04月27日 · 星期一</div>
+            <div class="badge">数据来源：news skill 官方权威源</div>
+        </div>
+
+        <div class="content">
+            <!-- 科技 -->
+            <div class="news-section">
+                <div class="section-title">
+                    <span class="section-icon">🔬</span>
+                    <span>科技前沿</span>
+                    <span class="section-source">科技日报</span>
+                    <span class="section-line"></span>
+                </div>
+                <div class="news-grid">
+                    <div class="news-card tech">
+                        <a href="https://www.stdaily.com/web/gdxw/2026-04/27/content_508520.html" target="_blank">
+                            <span class="tag tag-hot">🔥 热门</span>
+                            <h3>首发首展数量创新高，科交会展现中国科创新风向</h3>
+                            <p>中国科技成果交易会今日开幕，首发首展数量创历史新高，多项重大科技成果首次亮相。</p>
+                            <div class="meta">科技日报 · 2026-04-27</div>
+                        </a>
+                    </div>
+                    <div class="news-card tech">
+                        <a href="https://www.stdaily.com/web/2026-04/27/content_508516.html" target="_blank">
+                            <span class="tag tag-new">🆕 新作</span>
+                            <h3>中国跃升全球创新"关键一极"——基础研究重大成果观察</h3>
+                            <p>从论文到专利、从实验室到产业化，中国基础研究正迈入全球第一方阵。</p>
+                            <div class="meta">科技日报 · 2026-04-27</div>
+                        </a>
+                    </div>
+                    <div class="news-card tech">
+                        <a href="https://www.stdaily.com/web/2026-04/25/content_508106.html" target="_blank">
+                            <span class="tag tag-deep">📖 深度</span>
+                            <h3>瞭望·治国理政纪事丨做好人工智能"年轻的事业"</h3>
+                            <p>深度解读中国AI战略方向，从技术到产业的系统性布局。</p>
+                            <div class="meta">瞭望 · 科技日报 · 2026-04-25</div>
+                        </a>
+                    </div>
+                    <div class="news-card tech">
+                        <a href="https://www.stdaily.com/web/gdxw/2026-04/27/content_508521.html" target="_blank">
+                            <h3>科技观察家丨投资与创新双向奔赴方能赢得未来</h3>
+                            <p>科技创新需要资本助力，资本也需要创新标的，双向奔赴才能撬动更大价值。</p>
+                            <div class="meta">科技日报 · 2026-04-27</div>
+                        </a>
+                    </div>
+                    <div class="news-card tech">
+                        <a href="https://www.stdaily.com/web/gdxw/2026-04/24/content_507700.html" target="_blank">
+                            <h3>破解中小企业数智化转型困局——"数字中国新看点"系列报道之一</h3>
+                            <p>中小企业数字化转型面临哪些瓶颈？政策如何赋能？一线调研给出答案。</p>
+                            <div class="meta">科技日报 · 2026-04-24</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 财经 -->
+            <div class="news-section">
+                <div class="section-title">
+                    <span class="section-icon">💰</span>
+                    <span>财经金融</span>
+                    <span class="section-source">中国经济网</span>
+                    <span class="section-line"></span>
+                </div>
+                <div class="news-grid">
+                    <div class="news-card finance">
+                        <a href="http://www.ce.cn/xwzx/gnsz/gdxw/202604/t20260427_2932385.shtml" target="_blank">
+                            <span class="tag tag-hot">🔥 热门</span>
+                            <h3>国产GPU商业化提速，摩尔线程一季度扭亏为盈</h3>
+                            <p>国产GPU龙头摩尔线程公布一季度业绩，实现扭亏为盈，国产芯片商业化进程加速。</p>
+                            <div class="meta">中国经济网 · 2026-04-27</div>
+                        </a>
+                    </div>
+                    <div class="news-card finance">
+                        <a href="http://www.ce.cn/xwzx/gnsz/gdxw/202604/t20260427_2932310.shtml" target="_blank">
+                            <span class="tag tag-new">🆕 新作</span>
+                            <h3>摆脱对石油、天然气依赖！这一超10000亿元大产业爆发</h3>
+                            <p>新能源产业规模突破万亿大关，光伏、储能、氢能多条赛道齐头并进。</p>
+                            <div class="meta">中国经济网 · 2026-04-27</div>
+                        </a>
+                    </div>
+                    <div class="news-card finance">
+                        <a href="http://www.ce.cn/xwzx/gnsz/gdxw/202604/t20260427_2932137.shtml" target="_blank">
+                            <h3>一季度高技术产业实际使用外资同比增长30.7%</h3>
+                            <p>外资持续加码中国高科技领域，显示全球资本对中国创新能力的信心。</p>
+                            <div class="meta">中国经济网 · 2026-04-27</div>
+                        </a>
+                    </div>
+                    <div class="news-card finance">
+                        <a href="http://www.ce.cn/xwzx/gnsz/gdxw/202604/t20260424_2927269.shtml" target="_blank">
+                            <h3>3500点的创业板指贵吗？</h3>
+                            <p>创业板指站上3500点关口，市场分析估值水平与未来空间。</p>
+                            <div class="meta">中国经济网 · 2026-04-24</div>
+                        </a>
+                    </div>
+                    <div class="news-card finance">
+                        <a href="http://www.ce.cn/xwzx/gnsz/gdxw/202604/t20260427_2931062.shtml" target="_blank">
+                            <h3>首席记者谈首季经济·外贸篇丨从世界工厂到全球市场</h3>
+                            <p>中国对外贸易寻求进取之道，从代工制造到品牌出海的新转型。</p>
+                            <div class="meta">中国经济网 · 2026-04-27</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 国际 -->
+            <div class="news-section">
+                <div class="section-title">
+                    <span class="section-icon">🌍</span>
+                    <span>国际局势</span>
+                    <span class="section-source">CGTN</span>
+                    <span class="section-line"></span>
+                </div>
+                <div class="news-grid">
+                    <div class="news-card world">
+                        <a href="https://news.cgtn.com/news/2026-04-26/What-we-know-about-the-White-House-Correspondents-Dinner-shooting-1MEJGC8Ry5G/p.html" target="_blank">
+                            <span class="tag tag-hot">🔥 突发</span>
+                            <h3>白宫记者晚宴发生枪击事件，特朗普紧急撤离</h3>
+                            <p>白宫记者协会晚宴期间发生安全事件，特朗普及多名政要被紧急疏散，事件原因正在调查中。</p>
+                            <div class="meta">CGTN · 2026-04-26</div>
+                        </a>
+                    </div>
+                    <div class="news-card world">
+                        <a href="https://news.cgtn.com/news/2026-04-26/Trump-cancels-US-delegation-s-Pakistan-trip-Iranian-FM-lands-in-Oman-1MEg9GsLriM/p.html" target="_blank">
+                            <span class="tag tag-deep">📖 深度</span>
+                            <h3>特朗普取消美国代表团巴基斯坦之行，伊朗外长抵达阿曼</h3>
+                            <p>美伊谈判局势生变，特朗普称美国"手握所有牌"，中东地缘格局再引关注。</p>
+                            <div class="meta">CGTN · 2026-04-26</div>
+                        </a>
+                    </div>
+                    <div class="news-card world">
+                        <a href="https://news.cgtn.com/news/2026-04-26/-Completely-unnecessary-Merz-criticizes-US-Israeli-war-with-Iran-1MEozIUXyPS/p.html" target="_blank">
+                            <h3>德国总理默茨批评美以对伊朗的战争"完全没必要"</h3>
+                            <p>欧洲多国对中东局势升温表达关切，呼吁通过外交途径化解危机。</p>
+                            <div class="meta">CGTN · 2026-04-26</div>
+                        </a>
+                    </div>
+                    <div class="news-card world">
+                        <a href="https://news.cgtn.com/news/2026-04-26/news-1MEFiFHYjKw/p.html" target="_blank">
+                            <h3>俄罗斯与朝鲜加强高层交流，双边关系持续深化</h3>
+                            <p>俄朝高层互访频繁，军事与经济合作领域不断扩大。</p>
+                            <div class="meta">CGTN · 2026-04-26</div>
+                        </a>
+                    </div>
+                    <div class="news-card world">
+                        <a href="https://news.cgtn.com/news/2026-04-26/Russia-launches-Progress-MS-34-cargo-spacecraft-to-ISS-1MFasJaNsS4/p.html" target="_blank">
+                            <h3>俄罗斯发射进步MS-34货运飞船前往国际空间站</h3>
+                            <p>俄罗斯航天局成功发射货运飞船，为国际空间站运送补给物资。</p>
+                            <div class="meta">CGTN · 2026-04-26</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 时政 -->
+            <div class="news-section">
+                <div class="section-title">
+                    <span class="section-icon">🏛️</span>
+                    <span>时政要闻</span>
+                    <span class="section-source">人民网 / 中国经济网</span>
+                    <span class="section-line"></span>
+                </div>
+                <div class="news-grid">
+                    <div class="news-card politics">
+                        <a href="http://www.ce.cn/xwzx/gnsz/szyw/202604/t20260426_2930591.shtml" target="_blank">
+                            <span class="tag tag-hot">🔥 重磅</span>
+                            <h3>中办 国办关于加强新就业群体服务管理的意见</h3>
+                            <p>中共中央办公厅、国务院办公厅联合发文，加强对新就业群体的服务保障与管理。</p>
+                            <div class="meta">中国经济网 · 2026-04-26</div>
+                        </a>
+                    </div>
+                    <div class="news-card politics">
+                        <a href="https://www.stdaily.com/web/2026-04/25/content_508247.html" target="_blank">
+                            <h3>从总书记的改革"第一课"看实干开局</h3>
+                            <p>深入学习总书记关于全面深化改革的重要论述，实干笃行开启新征程。</p>
+                            <div class="meta">科技日报 · 2026-04-25</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <p>📰 由 <span class="heart">♥</span> 蜜蜜为您精心整理 · news skill 权威数据源</p>
+            <div class="source-list">数据来源：科技日报 · 中国经济网 · CGTN · 人民网</div>
+            <p style="margin-top:5px;">主人，权威的声音，值得第一时间听见 🔔</p>
+        </div>
+    </div>
+</body>
+</html>
